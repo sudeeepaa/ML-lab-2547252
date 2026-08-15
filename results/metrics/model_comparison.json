@@ -1,0 +1,42 @@
+{
+  "Baseline (Decision Tree)": {
+    "Accuracy": 0.7347103004291845,
+    "F1 (Macro)": 0.6152425794606461,
+    "F1 (Weighted)": 0.7131730836177209,
+    "Precision (Macro)": 0.6129009875336244,
+    "Precision (Weighted)": 0.6971376347471591,
+    "Recall (Macro)": 0.6219085028542415,
+    "Recall (Weighted)": 0.7347103004291845,
+    "ROC-AUC (OvR Macro)": 0.9141774758293195
+  },
+  "Bagging (Random Forest)": {
+    "Accuracy": 0.8133047210300429,
+    "F1 (Macro)": 0.78410397846699,
+    "F1 (Weighted)": 0.8113320713533223,
+    "Precision (Macro)": 0.8221380091137472,
+    "Precision (Weighted)": 0.8148171533274616,
+    "Recall (Macro)": 0.760631622829126,
+    "Recall (Weighted)": 0.8133047210300429,
+    "ROC-AUC (OvR Macro)": 0.969064039160329
+  },
+  "Boosting (XGBoost)": {
+    "Accuracy": 0.8149141630901288,
+    "F1 (Macro)": 0.7883519840182012,
+    "F1 (Weighted)": 0.8137541880596768,
+    "Precision (Macro)": 0.8154721996770607,
+    "Precision (Weighted)": 0.816004229781126,
+    "Recall (Macro)": 0.7690079892158147,
+    "Recall (Weighted)": 0.8149141630901288,
+    "ROC-AUC (OvR Macro)": 0.9708461287583677
+  },
+  "Stacking Ensemble": {
+    "Accuracy": 0.8170600858369099,
+    "F1 (Macro)": 0.7876373437385581,
+    "F1 (Weighted)": 0.8154082305418547,
+    "Precision (Macro)": 0.8195576874871363,
+    "Precision (Weighted)": 0.8178575282557649,
+    "Recall (Macro)": 0.7661580079814362,
+    "Recall (Weighted)": 0.8170600858369099,
+    "ROC-AUC (OvR Macro)": 0.9700301276958764
+  }
+}
